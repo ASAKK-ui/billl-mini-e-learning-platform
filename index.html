@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Learning Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1 class="logo">LearnHub</h1>
+                <button class="nav-toggle" onclick="toggleNav()">☰</button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#" onclick="showHomePage()">Home</a></li>
+                <li><a href="#" onclick="showCoursesPage()">Courses</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Home Page -->
+        <section id="homePage" class="page active">
+            <div class="container">
+                <div class="hero">
+                    <h2>Welcome to LearnHub</h2>
+                    <p>Explore our collection of courses and start your learning journey today!</p>
+                </div>
+                
+                <div class="courses-grid" id="coursesGrid">
+                    <!-- Courses will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Course Detail Page -->
+        <section id="courseDetailPage" class="page">
+            <div class="container">
+                <button class="back-btn" onclick="showHomePage()">← Back to Courses</button>
+                
+                <div class="course-header" id="courseHeader">
+                    <!-- Course title and description will be inserted here -->
+                </div>
+                
+                <div class="progress-section">
+                    <h3>Progress</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">0% Complete</span>
+                </div>
+                
+                <div class="lessons-list" id="lessonsList">
+                    <!-- Lessons will be dynamically inserted here -->
+                </div>
+                
+                <div class="completion-section">
+                    <button class="complete-btn" id="completeBtn" onclick="markCourseComplete()">
+                        Mark Course as Complete
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 LearnHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
